@@ -46,7 +46,7 @@ jobs:
           } > keystore.properties
 
       - name: Test the autoplay switch
-        run: ./gradlew --no-daemon --stacktrace :smarttubetv:testStmobileReleaseUnitTest --tests '*AutoplaySwitchTest'
+        run: ./gradlew --no-daemon --stacktrace :smarttubetv:testStmobileDebugUnitTest --tests '*AutoplaySwitchTest'
 
       - name: Build the release APKs
         run: ./gradlew --no-daemon --stacktrace :smarttubetv:assembleStmobileRelease -PprofgenPath="$PROFGEN"
